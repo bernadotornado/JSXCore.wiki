@@ -2,5 +2,5 @@
 ## FAQ:
 - Why is this framework called JSXCore?
 
-  Answer: This framework is "competing" with ASP.NET Core as both use C#. "asp-dot-net" has the same amount of syllables as "jay-es-ex" and as the main inspiration of JSXCore's syntax is jsx, the name represents the origin of this framework.
+   This framework is "competing" with ASP.NET Core as both use C#. "asp-dot-net" has the same amount of syllables as "jay-es-ex" and as the main inspiration of JSXCore's syntax is jsx, the name represents the origin of this framework.
 
